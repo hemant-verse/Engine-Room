@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>EngineRoom | Unified Dashboard</title>
+</head>
+<body>
+    <header class="navbar">
+        <h1 class="title">EngineRoom</h1>
+        <ul class="nav-links">
+            <li class="nav-item nav-home" data-app="home">Home</li>
+            <li class="nav-item nav-todo" data-app="todo">To-Do</li>
+            <li class="nav-item nav-weather" data-app="weather">Weather</li>
+            <li class="nav-item nav-expense" data-app="expense">Expenses</li>
+            <li class="nav-item nav-ecommerce" data-app="ecommerce">Shop</li>
+            <li class="nav-item nav-quiz" data-app="quiz">Quiz</li>
+        </ul>
+    </header>
+
+    <main class="main-content">
+        <!-- HOME SECTION -->
+        <section id="home-section" class="app-section active">
+            <div class="homecontainer">
+                <div class="hero-card">
+                    <h1>EngineRoom</h1>
+                    <p class="hero-subtitle">A Unified Single Page Application Portfolio</p>
+                    
+                    <div class="hero-section">
+                        <h3>About This Project</h3>
+                        <p>EngineRoom demonstrates my expertise in building modular, scalable web applications. This project consolidates five independent tools into a cohesive SPA, showcasing modern development practices.</p>
+                    </div>
+
+                    <div class="hero-section">
+                        <h3>Technical Implementation</h3>
+                        <ul class="features">
+                            <li><span>✓</span> ES6 Modules & Component Architecture</li>
+                            <li><span>✓</span> Dynamic Navigation & App Switching</li>
+                            <li><span>✓</span> LocalStorage State Management</li>
+                            <li><span>✓</span> Responsive Mobile Design</li>
+                            <li><span>✓</span> Namespaced CSS & No Conflicts</li>
+                        </ul>
+                    </div>
+
+                    <div class="hero-section">
+                        <h3>Apps Included</h3>
+                        <ul class="features">
+                            <li><span>→</span> Task Management with Completion Tracking</li>
+                            <li><span>→</span> Expense Tracking & Analytics</li>
+                            <li><span>→</span> Weather API Integration</li>
+                            <li><span>→</span> E-Commerce Cart System</li>
+                            <li><span>→</span> Interactive Quiz Engine</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TODO SECTION -->
+        <section id="todo-section" class="app-section">
+            <div class="todo-container">
+                <div class="todo-header">
+                    <h2>My Tasks</h2>
+                    <p>Stay organized. Break goals into manageable actions.</p>
+                </div>
+                <div class="todo-input-container">
+                    <input type="text" placeholder="Add a new task..." />
+                    <button>Add Task</button>
+                </div>
+                <ul class="todo-list"></ul>
+                <div class="todo-empty-state">
+                    <p>No tasks yet. Add one to get started!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPENSE SECTION -->
+        <section id="expense-section" class="app-section">
+            <div class="expense-container">
+                <div class="expense-header">
+                    <h2>Expense Tracker</h2>
+                    <p>Monitor your spending. Achieve financial clarity.</p>
+                </div>
+                <form class="expense-form">
+                    <div class="expense-form-row">
+                        <input type="text" placeholder="Expense name" />
+                        <input type="number" placeholder="Amount" min="0" step="0.01" />
+                    </div>
+                    <button type="submit">Add Expense</button>
+                </form>
+                <div class="expense-list-section">
+                    <h3>Recent Expenses</h3>
+                    <ul class="expense-list"></ul>
+                    <div class="expense-empty-state">
+                        <p>No expenses yet. Start tracking your spending.</p>
+                    </div>
+                </div>
+                <div class="expense-total">
+                    <h3>Total Spent</h3>
+                    <div class="expense-total-amount">$0.00</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WEATHER SECTION -->
+        <section id="weather-section" class="app-section">
+            <div class="weather-container">
+                <div class="weather-header">
+                    <h2>Weather Finder</h2>
+                    <p>Real-time weather data at your fingertips.</p>
+                </div>
+                <div class="weather-input-container">
+                    <input type="text" placeholder="Enter city name" />
+                    <button>Get Weather</button>
+                </div>
+                <div class="weather-info hidden">
+                    <div class="weather-city-name"></div>
+                    <div class="weather-temperature"></div>
+                    <div class="weather-description"></div>
+                </div>
+                <div class="weather-error hidden">
+                    ⚠ City not found. Please try again.
+                </div>
+            </div>
+        </section>
+
+        <!-- ECOMMERCE SECTION -->
+        <section id="ecommerce-section" class="app-section">
+            <div class="ecommerce-container">
+                <div class="ecommerce-header">
+                    <h2>Our Store</h2>
+                    <p>Discover, compare, and purchase. Simple shopping experience.</p>
+                </div>
+                <div class="ecommerce-products-section">
+                    <h3>Available Products</h3>
+                    <div class="ecommerce-product-list"></div>
+                </div>
+                <div class="ecommerce-cart-section">
+                    <h3>Shopping Cart</h3>
+                    <div class="ecommerce-cart-empty">
+                        <p>Your cart is empty. Start shopping!</p>
+                    </div>
+                    <ul class="ecommerce-cart-items"></ul>
+                    <div class="ecommerce-cart-total hidden">
+                        <h4>Order Summary</h4>
+                        <div class="ecommerce-total-price">$0.00</div>
+                        <button class="ecommerce-checkout-btn">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ SECTION -->
+        <section id="quiz-section" class="app-section">
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h2>Knowledge Quiz</h2>
+                    <p>Test your expertise. Learn something new.</p>
+                </div>
+                <button class="quiz-start-btn">Start Quiz</button>
+                <div class="quiz-question-container hidden">
+                    <div class="quiz-question-text"></div>
+                    <ul class="quiz-choices"></ul>
+                    <div class="quiz-button-group">
+                        <button class="quiz-button quiz-previous-btn hidden">← Previous</button>
+                    </div>
+                </div>
+                <div class="quiz-result-container hidden">
+                    <div class="quiz-result-title">Quiz Complete!</div>
+                    <div>Your Score:</div>
+                    <div class="quiz-result-score">0 / 4</div>
+                    <button class="quiz-restart-btn">Restart Quiz</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
